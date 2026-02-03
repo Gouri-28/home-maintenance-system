@@ -1,10 +1,10 @@
-# 🏠 Home Maintenance & Service Booking System
+# Home Maintenance & Service Booking System
 
 A complete full-stack application for booking home maintenance services with role-based access control.
 
-## 🎯 Features
+## Features
 
-### ✅ Core Features Implemented
+### Core Features Implemented
 
 1. **User Authentication**
    - Register with role selection (customer, provider, admin)
@@ -69,7 +69,7 @@ home-maintenance-system/
     └── admin-dashboard.html
 ```
 
-## 🚀 Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 - Python 3.8+
@@ -171,7 +171,7 @@ uvicorn main:app --reload --host 0.0.0.0 --port 8000
 - **Email**: mike@example.com
 - **Password**: password123
 
-## 📚 API Endpoints
+## API Endpoints
 
 ### Authentication
 ```
@@ -203,7 +203,7 @@ GET    /api/bookings/check-availability - Check time slot availability
 GET    /api/users/providers     - List all service providers
 ```
 
-## 🔑 Key Features Explained
+## Key Features Explained
 
 ### 1. Overlap Prevention Logic
 
@@ -218,8 +218,8 @@ overlap = (start_time < existing.end_time) AND (end_time > existing.start_time)
 Example:
 ```
 Existing Booking: 10:00 AM - 12:00 PM
-New Booking:      11:00 AM - 1:00 PM   ❌ OVERLAP - REJECTED
-New Booking:      12:00 PM - 2:00 PM   ✅ NO OVERLAP - ALLOWED
+New Booking:      11:00 AM - 1:00 PM   OVERLAP - REJECTED
+New Booking:      12:00 PM - 2:00 PM   NO OVERLAP - ALLOWED
 ```
 
 ### 2. Booking Status Workflow
@@ -240,7 +240,7 @@ Any status can be changed to CANCELLED.
 - **Provider**: Can view assigned bookings, update status
 - **Admin**: Full access to all features, manage services
 
-## 🧪 Testing the System
+## Testing the System
 
 ### Test Scenario 1: Complete Booking Flow
 1. Register as customer
@@ -290,7 +290,7 @@ Any status can be changed to CANCELLED.
 - notes
 - created_at
 
-## 🎨 UI Features
+## UI Features
 
 - Clean, modern gradient design
 - Responsive layout
@@ -300,7 +300,7 @@ Any status can be changed to CANCELLED.
 - Modal dialogs for forms
 - Error and success messages
 
-## 🔒 Security Features
+##  Security Features
 
 - Password hashing with bcrypt
 - JWT token authentication
@@ -308,7 +308,7 @@ Any status can be changed to CANCELLED.
 - SQL injection prevention (SQLAlchemy ORM)
 - Input validation (Pydantic)
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Database Connection Error
 ```bash
@@ -358,7 +358,7 @@ Make sure API is running and CORS is enabled (already configured in main.py)
 5. Try overlapping booking (show validation)
 6. Show admin features
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - [ ] Email notifications
 - [ ] Payment integration
@@ -370,16 +370,10 @@ Make sure API is running and CORS is enabled (already configured in main.py)
 - [ ] Mobile app (React Native)
 - [ ] Analytics dashboard
 
-## 📄 License
-
-This project is created for educational and interview purposes.
+.
 
 ## 🤝 Contributing
 
 Feel free to fork and enhance this project!
 
----
 
-**Created by**: Your Name  
-**Date**: January 2026  
-**Purpose**: Full-stack interview project demonstrating FastAPI + PostgreSQL + SQLAlchemy
