@@ -157,7 +157,7 @@ uvicorn main:app --reload --host 0.0.0.0 --port 8000
 - **API Documentation**: http://localhost:8000/docs
 - **Frontend**: Open `frontend/login.html` in your browser
 
-## 👤 Default Credentials
+##  Default Credentials
 
 ### Admin Account
 - **Email**: admin@maintenance.com
@@ -332,23 +332,6 @@ uvicorn main:app --port 8001
 
 ### CORS Error in Frontend
 Make sure API is running and CORS is enabled (already configured in main.py)
-
-## 📝 Interview Tips
-
-### When Explaining This Project:
-
-1. **Start with the problem**: "Users need a system to book home maintenance services"
-
-2. **Highlight key technical decisions**:
-   - Why PostgreSQL: Robust, ACID compliant, good for production
-   - Why FastAPI: Modern, fast, automatic API docs, async support
-   - Why SQLAlchemy: Type-safe, prevents SQL injection
-
-3. **Emphasize the overlap prevention logic**: This shows understanding of real-world constraints
-
-4. **Discuss the booking status workflow**: Shows understanding of business logic
-
-5. **Mention role-based access control**: Security awareness
 
 ### Demo Flow:
 1. Show API docs at /docs
